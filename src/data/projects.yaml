@@ -1,52 +1,50 @@
 - name: CV Maker
-  banner: 773247034/9b2f060a-293d-4285-8075-500eb9c3b9b0
+  banner: 773247034/dc35c8b4-8fc7-4bd6-9b14-a6be126edac2
   stack:
-  - react-original
-  - stylus-original
-  - typescript-plain
+    - react-original
+    - stylus-original
+    - typescript-plain
   description: An online tool that helps simplify the process of
     building a resume, allowing the input of relevant information
     that generates a PDF for download. Also available in Azerbaijani.
 
+- name: TS Battleship
+  banner: 728235696/6fbd6197-0f32-4ec8-aa1a-a228b29f59cc
+  stack:
+    - solidjs-plain
+    - firebase-plain
+    - vitest-plain
+    - typescript-plain
+  description: A classic board game, now a PWA with PvE
+    & PvP modes using Solid & Emotion, tested in Vitest.
+
 - name: Fifteen Puzzle
   banner: 641330748/16f92a9e-ed77-47ef-a025-c177936ecf29
   stack:
-  - tailwindcss-original
-  - typescript-plain
-  description: A popular puzzle game now available as an installable
-    PWA with a timer, a move counter, and a highlight for
-    correct placements made with TypeScript and Tailwind CSS.
+    - tailwindcss-original
+    - typescript-plain
+  description: An installable PWA puzzle game with timers,
+    move counts, & placement highlights in pure TypeScript.
 
 - name: JS Algorithms
   banner: 544421143/52c44920-17a8-43aa-9188-ae15321b5116
   stack:
-  - react-original
-  - reactrouter-plain
-  - javascript-plain
-  - typescript-plain
+    - react-original
+    - reactrouter-plain
+    - javascript-plain
+    - typescript-plain
   description: A frontend interface that comprises a component library,
     a syntax highlighter, and routing to display pure and interactive algorithms.
-
-- name: TS Battleship
-  banner: 728235696/6fbd6197-0f32-4ec8-aa1a-a228b29f59cc
-  stack:
-  - solidjs-plain
-  - firebase-plain
-  - vitest-plain
-  - typescript-plain
-  description: A classic board game recreated in a digital format
-    as a Progressive Web App using Solid & Emotion's CSS-in-JS.
-    Game logic tested in Vitest with complete coverage. PvE & PvP available.
 
 - name: Todo List
   banner: 672655216/4b7918b1-d150-4add-bf30-7df68680c93a
   stack:
-  - react-original
-  - redux-original
-  - firebase-plain
-  - tailwindcss-original
-  - vitest-plain
-  - typescript-plain
+    - react-original
+    - redux-original
+    - firebase-plain
+    - tailwindcss-original
+    - vitest-plain
+    - typescript-plain
   description: A complex, project-based todo list that uses Preact, Redux,
     Firebase for cloud storage, Nano ID for keys, dnd kit for the sidebar
     vertical drag n' drop, focus traps for accessibility.
@@ -54,9 +52,9 @@
 - name: Weather App
   banner: 719001057/f4ca86c4-53cd-48c4-ac4a-0971e8c7ccd4
   stack:
-  - html5-plain
-  - css3-plain
-  - typescript-plain
+    - html5-plain
+    - css3-plain
+    - typescript-plain
   description: A regular weather app built with Lit's custom web
     components and the W3.CSS classes, consuming the OpenWeather API.
     Uses the Geolocation API to automatically set the user's city.

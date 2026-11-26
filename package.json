@@ -1,7 +1,7 @@
 {
   "name": "portfolio",
   "private": true,
-  "version": "1.0.8",
+  "version": "1.0.9",
   "type": "module",
   "keywords": [
     "portfolio"
@@ -13,32 +13,37 @@
   "scripts": {
     "dev": "vite --open",
     "bundle": "tsc -b && vite build",
-    "preview": "vite preview",
-    "deployer": "bun bundle && gh-pages -b prod -m 'build(prod): deployment' -d dist",
+    "serve": "vite preview",
+    "ship": "bun bundle && gh-pages -b prod -m 'build(prod): deployment' -d dist",
     "fix": "biome check --fix --unsafe --no-errors-on-unmatched --reporter=concise",
-    "orphans": "knip --cache --no-exit-code"
+    "orphans": "knip-bun --cache --no-exit-code"
   },
   "commitlint": {
     "extends": [
       "@commitlint/config-conventional"
     ]
   },
+  "knip": {
+    "ignoreDependencies": [
+      "@riotjs/compiler"
+    ]
+  },
   "dependencies": {
     "modern-normalize": "^3.0.1",
-    "riot": "^10.1.6"
+    "riot": "^10.1.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.12",
-    "@commitlint/cli": "^21.2.2",
-    "@commitlint/config-conventional": "^21.2.2",
+    "@biomejs/biome": "^2.6.9",
+    "@commitlint/cli": "^21.2.4",
+    "@commitlint/config-conventional": "^21.2.4",
     "@modyfi/vite-plugin-yaml": "^1.1.1",
-    "@riotjs/compiler": "^10.0.4",
-    "@types/node": "^26.5.0",
+    "@riotjs/compiler": "^10.0.5",
+    "@types/node": "^26.6.11",
     "gh-pages": "^6.3.0",
-    "knip": "^6.35.1",
-    "rollup-plugin-riot": "^10.0.0",
-    "lefthook": "^2.1.12",
+    "knip": "^6.48.0",
+    "rollup-plugin-riot": "^10.1.0",
+    "lefthook": "^2.2.4",
     "typescript": "^7.0.2",
-    "vite": "^8.2.2"
+    "vite": "^8.4.0"
   }
 }
